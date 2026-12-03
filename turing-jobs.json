@@ -4794,24 +4794,6 @@
       "source": "turing"
     },
     {
-      "id": 118064,
-      "title": "Audio/Voice/Annotation Trainer - Portuguese (Brazil) Language",
-      "description": "<p><strong>Role Overview</strong></p><p>We\u2019re seeking a Portuguese Voice Actor for a multi-speaker diarization project involving natural, unscripted group conversations on assigned topics. This is a group recording task requiring active participation throughout the session.</p><p><strong>What does day-to-day look like?</strong></p><ul><li>Attend the full session at the assigned date, time, and time zone.</li><li>Speak clearly, respond to others, ask questions, and contribute fairly.</li><li>Follow topic guidance and use natural reactions without reading a script.</li><li>Provide the required recording equipment and a quiet environment.</li></ul><p>Recording Setup</p><ul><li>External microphone with wired headphones preferred; a high-quality wired headset with a built-in microphone is acceptable.</li><li>No Bluetooth earphones, laptop speakers, or open speakers.</li><li>Use the same equipment for your application audio sample and project session.</li><li>Ensure clear audio without background noise, echo, distortion, or microphone handling noise.</li></ul><p><strong>Availability</strong></p><p>You must attend at the exact assigned date, time, and time zone and actively contribute throughout the session. Silent attendance is not acceptable.</p><p><strong>Perks &amp; Offer</strong></p><ul><li>Fully remote work on AI projects with leading LLM companies.</li><li>Potential contract extension based on performance and project needs.</li><li>Flexible agreement; not full-time or part-time employment.</li></ul><p><strong>Evaluation Process</strong></p><p>Candidates will be shortlisted based on qualifications and relevant experience, followed by a delivery review before starting.</p><p><strong>About Turing</strong></p><p>Based in San Francisco, California, Turing is the world's leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research with high-quality data, advanced training pipelines, plus top AI researchers who specialize in coding, reasoning, STEM, multilinguality, multimodality, and agents; and second, by applying that expertise to help enterprises transform AI from proof of concept into proprietary intelligence with systems that perform reliably, deliver measurable impact, and drive lasting results on the P&amp;L.</p>",
-      "oneLinerDescription": "Participate in group conversations for an AI voice annotation project.",
-      "roleGroup": "Linguistics",
-      "locationType": "remote",
-      "referralReward": null,
-      "createdDate": "2026-11-03 11:24:20",
-      "jobCode": "hNZMT_-z1nHt",
-      "featuredJob": false,
-      "skills": [
-        "Communication"
-      ],
-      "plainUrl": "https://work.turing.com/jobs?jobId=118064",
-      "referralUrl": "https://work.turing.com/r/PvloNH-W-a",
-      "source": "turing"
-    },
-    {
       "id": 120072,
       "title": "3D Motion Evaluator (Human Motion & Physical Plausibility)",
       "description": "<p><strong>Role Overview</strong></p><p>We are seeking detail-oriented evaluators to support the evaluation and benchmarking of 2D and 3D embodied AI agents. In this role, you will review human animation sequences to assess movement naturalness, physical plausibility, and consistency. You will identify animation artifacts and apply standardized ratings based on the severity, frequency, and persistence of observed issues.</p><p><strong>What does day-to-day look like?</strong></p><ul><li>Review 2D and 3D human animations for natural movement and physical plausibility.</li><li>Assess foot placement, body balance, center-of-mass movement, and anatomical joint positioning.</li><li>Identify motion artifacts, including foot sliding, joint jitter, joint pops, body intersections, floating body parts, and unnatural poses.</li><li>Evaluate the severity, frequency, and persistence of movement inconsistencies throughout each clip.</li><li>Assign ratings on a 1\u20135 scale using provided guidelines, ranging from natural human motion to catastrophic motion.</li><li>Distinguish between minor, noticeable, persistent, and severe motion artifacts.</li><li>Evaluate each clip as a whole, avoiding the lowest rating solely because an agent pauses during a quiet moment.</li><li>Maintain accuracy, focus, and consistent judgment across multiple animation sequences.</li></ul><p><strong>Requirements</strong></p><ul><li>Strong visual observation skills and attention to detail.</li><li>Ability to distinguish natural from unnatural human movements and body positions.</li><li>Understanding of basic human anatomy, joint movement, and physical motion.</li><li>Ability to recognize common animation artifacts and physical inconsistencies.</li><li>Strong analytical skills and the ability to apply evaluation guidelines consistently.</li><li>Ability to sustain concentration while reviewing multiple animation sequences.</li></ul><p><strong>Preferred Qualifications</strong></p><ul><li>Relevant experience in animation, motion capture, biomechanics, game testing, or visual annotation.</li><li>Experience evaluating motion quality or applying structured scoring rubrics.</li></ul><p><strong>Offer Details</strong></p><p>This is a pay-per-task opportunity. Payment will be processed after successful completion and verification of the assigned tasks.</p><p><strong>About Turing</strong></p><p>Based in San Francisco, California, Turing is the world's leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research with high-quality data, advanced training pipelines, plus top AI researchers who specialize in coding, reasoning, STEM, multilinguality, multimodality, and agents; and second, by applying that expertise to help enterprises transform AI from proof of concept into proprietary intelligence with systems that perform reliably, deliver measurable impact, and drive lasting results on the P&amp;L.</p>",
@@ -5227,7 +5209,7 @@
       "oneLinerDescription": "Evaluate AI assistant responses based on user experience and quality.",
       "roleGroup": "Other",
       "locationType": "remote",
-      "referralReward": null,
+      "referralReward": 100,
       "createdDate": "2026-12-03 00:46:16",
       "jobCode": "CLWhIkEXdVnJ",
       "featuredJob": false,
@@ -6271,5 +6253,5 @@
       "source": "turing"
     }
   ],
-  "fetched_at": "2026-12-03T08:06:33Z"
+  "fetched_at": "2026-12-03T12:06:52Z"
 }
