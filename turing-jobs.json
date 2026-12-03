@@ -5221,6 +5221,24 @@
       "source": "turing"
     },
     {
+      "id": 122021,
+      "title": "AI Assistant Raters - US Based",
+      "description": "<p><strong>Role Overview</strong></p><p>We are seeking 67 US-based raters who are existing, active users of a specific AI assistant (Gemini, Instinct or Muse) to participate in assistant evaluations. The goal is to evaluate response quality from the perspective of real everyday users across specific age and education groups. Raters must be comfortable evaluating prompts and responses in English.</p><p><strong>Project Snapshot</strong></p><ul><li><strong>16-week project (with potential chances of extension)</strong></li><li>Commitment up to <strong>40 hours/week</strong></li><li>Fully remote | <strong>Paid in USD (Capped AHT)</strong></li><li>Potential Start date - <strong>As soon as possible</strong></li></ul><p><strong>Requirements</strong></p><ul><li>Location: must be currently based in the United States.</li><li>Assistant usage: must be an active user of the assigned assistant (Gemini, Instinct or Muse for more than 2 weeks)</li><li>HS / Some College / Associate: high school diploma, some college with no degree, or an Associate degree.</li><li>Bachelor's: Bachelor's degree is the highest level completed. Candidates holding a Master's, professional or doctoral degree do not qualify.</li><li>Language: fluent in English and comfortable evaluating prompts and responses in English.</li><li>Account: must use their own personal account on the assigned assistant, with sufficient conversation history to support evaluations.</li></ul><p><strong>Evaluation Process</strong></p><ul><li>Please fill the application form (with accurate information)</li><li>Talents will be selected based on the Internal Profile and Client Review</li></ul><p><strong>Perks of Freelancing With Turing</strong></p><ul><li>Gain hands-on experience working on a <strong>leading AI project</strong>, with the flexibility to contribute <strong>over a 16-week engagement</strong>.</li></ul><p><strong>About Turing</strong></p><p>Based in San Francisco, California, Turing is the world's leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research with high-quality data, advanced training pipelines, plus top AI researchers who specialize in coding, reasoning, STEM, multilinguality, multimodality, and agents; and second, by applying that expertise to help enterprises transform AI from proof of concept into proprietary intelligence with systems that perform reliably, deliver measurable impact, and drive lasting results on the P&amp;L.</p>",
+      "oneLinerDescription": "Evaluate AI assistant responses based on user experience and quality.",
+      "roleGroup": "Other",
+      "locationType": "remote",
+      "referralReward": null,
+      "createdDate": "2026-12-03 00:46:16",
+      "jobCode": "CLWhIkEXdVnJ",
+      "featuredJob": false,
+      "skills": [
+        "Communication"
+      ],
+      "plainUrl": "https://work.turing.com/jobs?jobId=122021",
+      "referralUrl": "https://work.turing.com/r/EDt-9If-3q",
+      "source": "turing"
+    },
+    {
       "id": 121703,
       "title": "3D Motion Evaluator",
       "description": "<p><strong>Role Overview</strong></p><p>We are seeking detail-oriented evaluators with a strong eye for visual detail and human movement to support the evaluation and benchmarking of 2D &amp; 3D embodied AI agents. This role involves assessing 2D &amp; 3D human animations for naturalness, physical plausibility, and movement consistency. Annotators will identify unnatural movements, animation artifacts, and physical inconsistencies, assigning ratings based on the severity of the observed issues.</p><p><strong>What does day-to-day look like?</strong></p><ul><li>Review 2D and 3D human animation sequences and evaluate the naturalness and physical plausibility of movements.</li><li>Assess movement characteristics, including foot placement, body balance, center-of-mass movement, and anatomical joint positioning.</li><li>Identify motion artifacts such as foot sliding, jitter, joint pops, body intersections, floating body parts, and unnatural poses.</li><li>Evaluate the severity, frequency, and persistence of motion inconsistencies throughout each clip.</li><li>Assign ratings on a 1 to 5 scale based on the provided evaluation guidelines, ranging from natural human motion to catastrophic motion.</li><li>Distinguish between minor, noticeable, persistent, and severe motion artifacts while applying consistent judgment.</li><li>Avoid assigning the lowest rating solely because an agent pauses during a quiet moment; evaluate the overall movement across the full clip.</li><li>Maintain accuracy and consistency when evaluating motion quality across different animation sequences.</li></ul><p><strong>Requirements</strong></p><ul><li>Strong visual observation skills and attention to detail.</li><li>Ability to recognize natural versus unnatural human movements and body positioning.</li><li>Understanding of basic human anatomy, joint movements, and physical motion.</li><li>Ability to identify animation artifacts such as foot sliding, joint jitter, body intersections, and unnatural poses.</li><li>Strong analytical skills and the ability to apply rating criteria consistently.</li><li>Sustained focus and consistency when evaluating multiple 3D animation sequences.</li></ul><p><strong>About Turing</strong></p><p>Based in San Francisco, California, Turing is the world's leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research with high-quality data, advanced training pipelines, plus top AI researchers who specialize in coding, reasoning, STEM, multilinguality, multimodality, and agents; and second, by applying that expertise to help enterprises transform AI from proof of concept into proprietary intelligence with systems that perform reliably, deliver measurable impact, and drive lasting results on the P&amp;L.</p>",
@@ -6253,5 +6271,5 @@
       "source": "turing"
     }
   ],
-  "fetched_at": "2026-12-03T00:06:49Z"
+  "fetched_at": "2026-12-03T04:06:31Z"
 }
