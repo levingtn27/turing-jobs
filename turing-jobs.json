@@ -6236,26 +6236,7 @@
       "plainUrl": "https://work.turing.com/jobs?jobId=119697",
       "referralUrl": "https://work.turing.com/r/eicSU1YahO",
       "source": "turing"
-    },
-    {
-      "id": 119338,
-      "title": "Specialist Software Operator (Domain Tasks)",
-      "description": "<p><strong>Role Overview</strong></p><p>We benchmark AI models on real desktop engineering/scientific/professional software. We need operators to execute assigned tasks inside a specified application and record clean, correct completions.</p><p><strong>Tool</strong></p><p><strong>Any of these: ERPNext, UGENE, Flow5 (plus adjacent tools as needed).</strong></p><p><strong>What does day-to-day look like?</strong></p><ul><li>Execute exactly the instructed steps (create/modify/run domain objects) using given values \u2014 no improvising</li><li>Save/export requested outputs (files, IDs, reports, screenshots) with correct names/locations</li><li>Record your screen where asked; report ambiguities instead of guessing</li></ul><p><strong>Requirements</strong></p><ul><li>Hands-on operator-level skill with the primary tool (or close equivalent)</li><li>Working knowledge of core domain concepts/file types</li><li>Strict instruction-following and attention to detail</li><li>Reliable remote recording setup</li><li>Clear written English</li></ul><p><strong>Preferred Qualifications</strong></p><ul><li>Experience with adjacent tools; scripting/batch runs for repetitive tasks.</li></ul><p><strong>Offer Details</strong></p><ul><li><strong>Project type -</strong> Pay-per-task (PPT)</li><li><strong>AHT -</strong> 60 minutes (approx.)</li><li><strong>Engagement -</strong> Full time</li></ul><p><strong>About Turing</strong></p><p>Based in San Francisco, California, Turing is the world's leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research with high-quality data, advanced training pipelines, plus top AI researchers who specialize in coding, reasoning, STEM, multilinguality, multimodality, and agents; and second, by applying that expertise to help enterprises transform AI from proof of concept into proprietary intelligence with systems that perform reliably, deliver measurable impact, and drive lasting results on the P&amp;L.</p>",
-      "oneLinerDescription": "Follow exact steps in domain tools and record correct outputs.",
-      "roleGroup": "Cloud & Infrastructure",
-      "locationType": "remote",
-      "referralReward": null,
-      "createdDate": "2026-11-12 17:32:50",
-      "jobCode": "RyOh6GOBuplB",
-      "featuredJob": false,
-      "skills": [
-        "System Admin",
-        "ERP"
-      ],
-      "plainUrl": "https://work.turing.com/jobs?jobId=119338",
-      "referralUrl": "https://work.turing.com/r/GC6UacIwrb",
-      "source": "turing"
     }
   ],
-  "fetched_at": "2026-12-12T16:06:32Z"
+  "fetched_at": "2026-12-12T20:06:47Z"
 }
