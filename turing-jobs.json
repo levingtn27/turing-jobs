@@ -6086,31 +6086,7 @@
       "plainUrl": "https://work.turing.com/jobs?jobId=120551",
       "referralUrl": "https://work.turing.com/r/Kali7Nmi2x",
       "source": "turing"
-    },
-    {
-      "id": 120499,
-      "title": "Data Engineer + Java",
-      "description": "<h2><strong>Data Engineer + Java (Snowflake Integration)</strong></h2><p><strong>Job ID:</strong> 120499<br> <strong>Domain:</strong> BFSI<br> <strong>Experience:</strong> 6\u201310 years<br> <strong>Location:</strong> Gurugram, hybrid (3 days a week in office)</p><h3><strong>Role overview</strong></h3><p>We need a data engineer who designs data and builds in Java. You will design and build data pipelines and Java services that connect with Snowflake for a BFSI client. This is a data-first role. We are not looking for a backend developer who has only used Snowflake lightly.</p><h3><strong>What you will do</strong></h3><ul>  <li>Design data models and schemas for analytics (raw, staging and curated layers, partitioning, warehouse design) on Snowflake.</li>  <li>Build ingestion and transformation pipelines, batch and near real time.</li>  <li>Build Java services (Spring Boot, REST microservices) that read from and write to Snowflake using JDBC/ODBC.</li>  <li>Manage virtual warehouses and schemas. Optimise SQL and Snowflake cost and performance.</li>  <li>Build with BFSI needs in mind: transaction data, compliance, encryption and high availability.</li>  <li>Work with the team on code reviews, CI/CD and production support.</li></ul><h3><strong>Must-have</strong></h3><ul>  <li><strong>Data engineering experience with data design.</strong> This means data modelling, schema design and pipeline design, not only running queries.</li>  <li><strong>Java 17 or above</strong>, with Spring Boot, REST microservices and Hibernate/JPA.</li>  <li><strong>Snowflake integration</strong> (JDBC/ODBC, warehouses, schemas), with strong SQL and query optimisation.</li>  <li>RDBMS experience (PostgreSQL, Oracle or MySQL).</li>  <li>Any one cloud: AWS, Azure or GCP.</li>  <li>Docker, CI/CD, Git and Linux.</li>  <li><strong>BFSI domain experience.</strong></li></ul><h3><strong>Good-to-have</strong></h3><ul>  <li>Kafka or other messaging (MQ)</li>  <li>Data warehousing and financial reporting</li>  <li>Agile delivery experience</li></ul><h3><strong>Profile rules</strong></h3><ul>  <li>Short stints will not be considered.</li>  <li>Experience at reputable companies and a strong college background are preferred.</li></ul><h3><strong>Not a fit</strong></h3><ul>  <li>Backend developers with no real data engineering or data design work, even if Snowflake appears on the resume.</li>  <li>Candidates with repeated short tenures.</li></ul>",
-      "oneLinerDescription": "Build Snowflake data pipelines and services for banking systems.",
-      "roleGroup": "ML/Data Engineering",
-      "locationType": "remote",
-      "referralReward": null,
-      "createdDate": "2026-11-20 12:27:17",
-      "jobCode": "l4as07p7tjQF",
-      "featuredJob": false,
-      "skills": [
-        "Data Engineering",
-        "Snowflake",
-        "Java",
-        "REST/RESTful APIs",
-        "Spring Boot",
-        "Data Governance",
-        "Data Management"
-      ],
-      "plainUrl": "https://work.turing.com/jobs?jobId=120499",
-      "referralUrl": "https://work.turing.com/r/lWUvPgH_oE",
-      "source": "turing"
     }
   ],
-  "fetched_at": "2026-12-20T12:05:10Z"
+  "fetched_at": "2026-12-20T16:05:11Z"
 }
